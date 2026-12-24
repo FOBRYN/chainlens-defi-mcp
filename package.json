@@ -1,0 +1,15 @@
+{
+  "name": "chainlens-defi-mcp",
+  "version": "1.0.0",
+  "description": "Remote Streamable HTTP MCP server for Polymarket odds previews, DexScreener snapshots, EVM gas checks, Solana SPL rug checks, and dual-rail x402 alpha API discovery.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FOBRYN/chainlens-defi-mcp.git"
+  },
+  "keywords": ["mcp", "polymarket", "defi", "solana", "dexscreener", "gas", "rug-check", "x402", "usdc"]
+}

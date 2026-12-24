@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FOBRYN/chainlens-defi-mcp",
+  "title": "ChainLens DeFi & Polymarket Alpha MCP",
+  "description": "Polymarket, DexScreener, EVM gas, Solana rug-check previews, and dual-rail x402 API discovery.",
+  "repository": {
+    "url": "https://github.com/FOBRYN/chainlens-defi-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chainlens-web.dlagdhi.workers.dev/mcp/defi"
+    }
+  ]
+}
